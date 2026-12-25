@@ -1,17 +1,23 @@
 """Chargement du modèle de sentiment et prédiction."""
+import logging
+import os
 from pathlib import Path
 
 import joblib
 
-MODEL_PATH = Path("models/model.joblib")
+logger = logging.getLogger("uvicorn.error")
+
+MODEL_PATH = Path(os.getenv("MODEL_PATH", "models/model.joblib"))
 
 _modele = None
 
 
-def load_model(path: Path = MODEL_PATH):
+def load_model(path: Path | None = None):
     """Charge le modèle depuis le disque et le garde en mémoire."""
     global _modele
-    _modele = joblib.load(path)
+    chemin = Path(path) if path else MODEL_PATH
+    _modele = joblib.load(chemin)
+    logger.info("Modèle chargé depuis %s", chemin)
     return _modele
 
 
