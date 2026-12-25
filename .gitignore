@@ -1,0 +1,11 @@
+# Environnements locaux
+.venv/
+venv/
+# Caches Python
+__pycache__/
+*.pyc
+.pytest_cache/
+# Secrets et configuration locale
+.env
+# Artefacts régénérables
+models/*.joblib

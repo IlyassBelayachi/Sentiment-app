@@ -1,0 +1,41 @@
+texte,label
+"Excellent produit, je le recommande vivement",positif
+"Livraison rapide et produit conforme à la description",positif
+"Très satisfait de mon achat, qualité au rendez-vous",positif
+"Parfait, rien à redire, je recommande",positif
+"Service client réactif et très aimable",positif
+"Super qualité pour le prix, ravi de cet achat",positif
+"Produit impeccable, emballage soigné",positif
+"Je suis ravie, fonctionne parfaitement depuis un mois",positif
+"Excellent rapport qualité prix, je rachèterai",positif
+"Article conforme, livraison en avance, merci",positif
+"Très bonne expérience, vendeur sérieux",positif
+"Produit génial, toute la famille l'adore",positif
+"Efficace et facile à utiliser, je recommande",positif
+"Belle finition, solide et agréable au toucher",positif
+"Commande reçue rapidement, très bon produit",positif
+"Top, exactement ce que je cherchais",positif
+"Qualité excellente, bien meilleur que prévu",positif
+"Bravo pour le suivi de commande, parfait",positif
+"Produit fiable, très content de mon choix",positif
+"Super service, retour accepté sans problème",positif
+"Très déçu, le produit est arrivé cassé",négatif
+"Nul, ne fonctionne pas du tout",négatif
+"Livraison en retard de deux semaines, inadmissible",négatif
+"Qualité médiocre, il s'est cassé au bout de trois jours",négatif
+"Service client injoignable, aucune réponse à mes messages",négatif
+"Produit défectueux, je demande un remboursement",négatif
+"Horrible expérience, plus jamais chez ce vendeur",négatif
+"Arnaque, l'article ne correspond pas à la photo",négatif
+"Mauvaise qualité, matériaux bas de gamme",négatif
+"Colis abîmé et pièces manquantes, très déçu",négatif
+"Inutilisable, la batterie ne tient pas une heure",négatif
+"Trop cher pour ce que c'est, mauvais achat",négatif
+"Le vendeur refuse le remboursement, honteux",négatif
+"Bruyant et lent, je regrette cet achat",négatif
+"Emballage déchiré et produit rayé, décevant",négatif
+"Mode d'emploi incompréhensible et appareil en panne",négatif
+"Délai non respecté et aucune excuse, nul",négatif
+"Produit de mauvaise qualité, à éviter",négatif
+"Déçu, la taille ne correspond pas et le retour est payant",négatif
+"Panne après une semaine, service après-vente catastrophique",négatif
